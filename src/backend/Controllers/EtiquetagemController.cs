@@ -16,7 +16,7 @@ namespace sonhopadaria.Controllers
             _context = context;
         }
 
-        // GET: api/Etiquetagem
+        // GET: api/Etiquetagem aaaaaaaaaaaaaaaaa
         [HttpGet]
         public async Task<ActionResult<IEnumerable<TB_ETIQUETAGEM>>> GetEtiquetas()
         {
